@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.btn{
+    background-color: #fd6e0a;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+
+}
+.top-container{
+    background-image: url(/images/banner/banner1.png);
+    width: 1600px;
+    height: 808px;
+}
+.top-content h1{
+    font-size: 65px;
+    font-weight: bold;
+    width: 525px;
+    text-align: right;
+    padding-left: 845px;   
+    padding-top: 216px;
+}
+.top-content p{
+    font-size: 16px;
+    width: 525px;
+    text-align: right;
+    padding-top: 20px;
+    padding-left: 845px;   
+}
+.top-btn{
+    padding-left: 1210px;   
+    padding-top: 60px;
+    
+}
